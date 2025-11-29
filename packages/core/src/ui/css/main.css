@@ -1,0 +1,28 @@
+.editor-text-view {
+    font-size: 14px;
+    font-family: 'Monospace', monospace;
+}
+
+.compact-tree {
+    padding: 0;
+}
+
+.compact-tree listview {
+    padding: 0;
+}
+
+.compact-tree treeexpander {
+    padding: 0;
+    margin: 0;
+}
+
+.compact-tree treeexpander image {
+    padding: 0 4px;
+    margin: 0;
+}
+
+.compact-tree listitem {
+    padding: 0;
+    margin: 0;
+    min-height: 24px;
+}

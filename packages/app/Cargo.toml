@@ -1,0 +1,10 @@
+[package]
+name = "app"
+description = "Heiwa"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+haiwa_core = { package = "core", path = "../core" }
+env_logger = "0.11.8"
+pretty_env_logger = "0.5.0"

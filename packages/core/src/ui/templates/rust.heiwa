@@ -1,0 +1,6 @@
+// Welcome to Heiwa!
+// Click the "open" in the header button to load a directory.
+
+fn main() {
+    println!("Hello, world!");
+}

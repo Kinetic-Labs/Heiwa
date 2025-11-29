@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = ["packages/*"]
+
+[profile.max]
+inherits = "release"
+panic = "abort"
+lto = true
+codegen-units = 1
+opt-level = 3
+
+[profile.dev]
+panic = "abort"
+codegen-units = 512
+incremental = true
